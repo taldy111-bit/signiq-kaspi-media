@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-27T12:33:35+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-27T17:48:13+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>SIGNIQ</company>
   <merchantid>30373699</merchantid>
   <offers>
@@ -32060,6 +32060,594 @@
       <brand>signiq</brand>
       <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
       <price>28990</price>
+    </offer>
+    <offer sku="SIGNIQ-D01-02">
+      <model>Менюхолдер SIGNIQ A5 L-образный (14,8×21 см) — набор 5 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D01-03">
+      <model>Подставка SIGNIQ под Kaspi QR 10×15 см (акрил + Ромарк золото)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4490</price>
+    </offer>
+    <offer sku="SIGNIQ-D01-07">
+      <model>Ценник SIGNIQ мини 4×6 см — набор 20 шт (акрил 1,8 мм)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D01-08">
+      <model>Табличка настольная SIGNIQ «RESERVED / БРОНЬ» 15×6 см — 5 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D01-09">
+      <model>Буклетница настольная SIGNIQ Евро (10×21 см) — набор 3 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D01-10">
+      <model>Комплект табличек SIGNIQ «Дәретхана / Туалет» М+Ж 30×10 см (2 шт)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D02-01">
+      <model>Ценник SIGNIQ 9×6 см (акрил 1,8 мм) — набор 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D02-03">
+      <model>Подставка витринная SIGNIQ горка 3 ступени 25×18 см (акрил 2 мм)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D02-04">
+      <model>Подставка SIGNIQ под смартфон / товар (акрил 2 мм) — набор 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D02-05">
+      <model>Визитница настольная SIGNIQ (акрил 2 мм) — набор 5 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4490</price>
+    </offer>
+    <offer sku="SIGNIQ-D02-06">
+      <model>Бокс для чаевых SIGNIQ «Рахмет / Спасибо» 15×12×15 см (акрил + УФ)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D02-07">
+      <model>Менюхолдер SIGNIQ A4 L-образный (21×29,7 см) — набор 5 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>11990</price>
+    </offer>
+    <offer sku="SIGNIQ-D03-01">
+      <model>Комплект табличек SIGNIQ «Старт бизнеса» 6-в-1 (RU, чёрный/золото)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>19990</price>
+    </offer>
+    <offer sku="SIGNIQ-D03-03">
+      <model>Комплект SIGNIQ «HoReCa / Кофейня Старт» (8 предметов, чёрный/золото)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>26990</price>
+    </offer>
+    <offer sku="SIGNIQ-D03-04">
+      <model>Подставка SIGNIQ под Kaspi QR на деревянной базе (дуб/сосна + золото)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D03-05">
+      <model>Подставка SIGNIQ «Оставьте отзыв в 2GIS» 10×15 см (акрил + золото)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>3990</price>
+    </offer>
+    <offer sku="SIGNIQ-D03-07">
+      <model>Планер магнитный SIGNIQ прозрачный акриловый А4 на холодильник (RU)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>8990</price>
+    </offer>
+    <offer sku="SIGNIQ-D03-08">
+      <model>Планер магнитный SIGNIQ прозрачный акриловый А3 на холодильник (RU)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>12990</price>
+    </offer>
+    <offer sku="SIGNIQ-D03-09">
+      <model>Планер магнитный SIGNIQ акриловый А3 «Апталық / Айлық жоспар» (KZ)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>12990</price>
+    </offer>
+    <offer sku="SIGNIQ-D03-10">
+      <model>Планер офисный настенный SIGNIQ акриловый А2 (42×60 см, на держателях)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>21990</price>
+    </offer>
+    <offer sku="SIGNIQ-D04-01">
+      <model>Лототрон акриловый настольный SIGNIQ 25×25×30 см (с прорезью и замком)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>19990</price>
+    </offer>
+    <offer sku="SIGNIQ-D04-02">
+      <model>Подставка витринная SIGNIQ горка 4 ступени 30×24×20 см (акрил 2 мм)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D04-03">
+      <model>Табличка офисная со сменной вставкой SIGNIQ 30×12 см на держателях</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D04-04">
+      <model>Комплект офисных табличек со сменной вставкой SIGNIQ 30×12 см — 5 шт (B2B)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>21990</price>
+    </offer>
+    <offer sku="SIGNIQ-D04-07">
+      <model>Набор тейбл-тентов SIGNIQ А4 на деревянной базе (дуб/сосна + акрил) — 3 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>12990</price>
+    </offer>
+    <offer sku="SIGNIQ-D05-04">
+      <model>Набор брелоков с номерами 1–50 для ключей SIGNIQ (отели, ЖК, СТО) + кольца</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>9990</price>
+    </offer>
+    <offer sku="SIGNIQ-D05-05">
+      <model>Ключница настенная офисная SIGNIQ на 24 ключа (нумерация 1–24, Ромарк)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>11990</price>
+    </offer>
+    <offer sku="SIGNIQ-D06-01">
+      <model>Ключница настенная офисная B2B SIGNIQ на 50 ключей (нумерация 1–50, Ромарк)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>19990</price>
+    </offer>
+    <offer sku="SIGNIQ-D06-03">
+      <model>Набор дверных бирок (дорхенгеров) SIGNIQ «Не беспокоить / Мазаламаңыз» — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D06-07">
+      <model>Набор акриловых топперов для торта и букетов SIGNIQ «Туған күніңмен / Құтты болсын!» — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D06-08">
+      <model>Автовизитка парковочная с номером телефона SIGNIQ (чёрный акрил + золото, со сменными цифрами)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>3990</price>
+    </offer>
+    <offer sku="SIGNIQ-D07-05">
+      <model>Набор садовых бирок для рассады и растений SIGNIQ — 30 шт + маркер</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>3990</price>
+    </offer>
+    <offer sku="SIGNIQ-D07-06">
+      <model>Набор карточек рассадки гостей на банкет / той SIGNIQ «Құрметті қонақ» (акрил + золото) — 20 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D07-09">
+      <model>Наградная плакетка-диплом SIGNIQ «АЛҒЫС ХАТ / БЛАГОДАРНОСТЬ» А5 на подставке (акрил + золото)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D08-06">
+      <model>Набор настенных держателей для пультов ДУ (2 секции, акрил 2 мм + скотч 3М) SIGNIQ — 2 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>3990</price>
+    </offer>
+    <offer sku="SIGNIQ-D08-08">
+      <model>Диспенсер-органайзер для чайных пакетиков и сахара SIGNIQ 4 секции (акрил + золото, 22×16×10 см)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D08-09">
+      <model>Набор трафаретов для кофе, капучино и выпечки SIGNIQ (ПЭТ 0,5 мм, 10 дизайнов) — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>3990</price>
+    </offer>
+    <offer sku="SIGNIQ-D08-10">
+      <model>Настольная игра «Крестики-нолики» подарочная SIGNIQ (чёрный + зеркальное золото, 18×18 см)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D09-01">
+      <model>Настенная полка-держатель для умной колонки (Алиса / Маруся) и камеры SIGNIQ (акрил 3 мм, 15×15 см)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D11-01">
+      <model>Набор табличек-номеров для примерочных SIGNIQ (1–6, Ромарк золото + чёрный акрил, 10×10 см) — 6 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D11-02">
+      <model>Акриловые подставки под обувь (кроссовки / туфли) для витрин SIGNIQ (акрил 3 мм, 20×8×10 см) — 6 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D11-03">
+      <model>Набор бирок для багажа и чемоданов со стальным тросиком SIGNIQ (Ромарк золото/чёрный, 9×5 см) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>3990</price>
+    </offer>
+    <offer sku="SIGNIQ-D11-04">
+      <model>Магнитный индикатор для посудомойки «ЧИСТО / ГРЯЗНО • ТАЗА / ЛАС» SIGNIQ (слайдер, 18×5 см) — 2 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>3990</price>
+    </offer>
+    <offer sku="SIGNIQ-D11-05">
+      <model>Защитные акриловые накладки на выключатели и розетки от загрязнения стен SIGNIQ (15×15 см) — 6 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>3990</price>
+    </offer>
+    <offer sku="SIGNIQ-D11-07">
+      <model>Настенный акриловый органайзер-полка для специй и соусов SIGNIQ (3 мм + скотч 3М, 30×10×6 см) — 2 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D11-08">
+      <model>Набор детских трафаретов для рисования «Животные, транспорт и алфавит KZ+RU» SIGNIQ (ПЭТ 0,5 мм) — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>3990</price>
+    </offer>
+    <offer sku="SIGNIQ-D11-09">
+      <model>Настольная акриловая подставка для кухонных ножей на 5 слотов SIGNIQ (акрил 4 мм, 22×12×20 см)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D12-01">
+      <model>Набор ПВХ табличек для ЖК и ОСИ «Правила двора и подъезда» SIGNIQ (20×20 см, KZ+RU, ПВХ 3 мм) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D12-02">
+      <model>Комплект ПВХ табличек пожарной безопасности «МЧС / Охрана» SIGNIQ (20×20 см, KZ+RU, ПВХ 3 мм) — 6 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D12-03">
+      <model>Набор влагостойких ПВХ табличек для бани, сауны и бассейна SIGNIQ (25×15 см, KZ+RU, ПВХ 3 мм) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D12-04">
+      <model>Набор ПВХ табличек для СТО, шиномонтажа и автомойки SIGNIQ (30×20 см, KZ+RU, ПВХ 3 мм) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D12-05">
+      <model>Набор ПВХ табличек для клиник и стоматологий «Идёт приём / Кварцевание» SIGNIQ (30×12 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D12-06">
+      <model>Комплект ПВХ табличек «Намазхана / Тахаратхана / Обувь» SIGNIQ (30×15 см, KZ+RU, ПВХ 3 мм) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D12-07">
+      <model>Набор ПВХ табличек для посуточных квартир и хостелов «Памятка гостю» SIGNIQ (20×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>3990</price>
+    </offer>
+    <offer sku="SIGNIQ-D12-09">
+      <model>Набор ПВХ табличек охраны труда и СИЗ «Каска / Перчатки / Опасная зона» SIGNIQ (20×20 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D12-10">
+      <model>Набор ПВХ табличек для школ и учебных центров KZ+RU SIGNIQ (30×10 см, ПВХ 3 мм) — 5 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D13-01">
+      <model>Комплект ПВХ табличек для СЭС и кухни общепита «Сырое мясо / Готовая продукция / Овощи» SIGNIQ (20×15 см, KZ+RU) — 6 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D13-02">
+      <model>Набор ПВХ табличек для салонов красоты, барбершопов и косметологии SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D13-03">
+      <model>Набор ПВХ табличек для фитнес-клубов и спортзалов «Раздевалка / Веса на место» SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D13-05">
+      <model>Набор ПВХ табличек для детских игровых комнат и центров развития SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D13-06">
+      <model>Комплект офисных ПВХ табличек «Директор / Бухгалтерия / Переговорная / Кадры / Персонал» SIGNIQ (30×10 см, KZ+RU) — 5 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D13-07">
+      <model>Набор ПВХ табличек для раздельного сбора мусора и эко-контейнеров SIGNIQ (20×20 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D13-08">
+      <model>Набор ПВХ знаков для парковки и ворот «Машины не ставить / Выезд 24/7 / Для клиентов» SIGNIQ (30×20 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D13-09">
+      <model>Набор ПВХ табличек-инструкций для автомойки самообслуживания SIGNIQ (30×20 см, KZ+RU, ПВХ 3 мм) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D13-10">
+      <model>Набор ПВХ табличек для ветеринарных клиник и зоомагазинов SIGNIQ (25×15 см, KZ+RU, ПВХ 3 мм) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D14-01">
+      <model>Набор ПВХ табличек для гостиниц и отелей «Ресепшн / Заезд–Выезд / Хранение багажа» SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D14-02">
+      <model>Набор ПВХ табличек для аптек и оптик «Дежурная аптека / Рецептурный отдел / Перерыв» SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D14-03">
+      <model>Набор ПВХ табличек для цветочных магазинов и витрин-холодильников SIGNIQ (20×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D14-04">
+      <model>Набор ПВХ табличек для продуктовых магазинов и пекарен «В долг не отпускаем / Свежая выпечка» SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D14-05">
+      <model>Набор ПВХ знаков электробезопасности для щитовых и объектов «220/380В / Не включать» SIGNIQ (20×20 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D14-06">
+      <model>Комплект медицинских ПВХ табличек на двери клиники «Регистратура / Процедурная / УЗИ / Лаборатория / Главврач» SIGNIQ (30×10 см, KZ+RU) — 5 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D14-07">
+      <model>Набор ПВХ табличек для компьютерных клубов и лаунж-баров «21+ / VIP-зал / Штраф» SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D14-09">
+      <model>Набор ПВХ табличек для складов и логистики «Приёмка / Отгрузка / Возвраты / Погрузчик» SIGNIQ (30×20 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D14-10">
+      <model>Набор ПВХ табличек для швейных ателье и химчисток «Примерочная / Приём заказов / Срочный ремонт» SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D15-01">
+      <model>Набор ПВХ табличек для детских садов и яслей «Группа / Раздевалка / Тихий час / Медблок» SIGNIQ (30×10 см, KZ+RU) — 5 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D15-03">
+      <model>Набор ПВХ табличек для частного сектора, дач и ворот «Злая собака / Частная территория / Видеонаблюдение» SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D15-04">
+      <model>Набор ПВХ табличек для баз отдыха, глэмпингов и зон барбекю «Мангальная зона / Костры / Пляж» SIGNIQ (30×20 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D15-05">
+      <model>Набор ПВХ табличек для коворкингов, переговорных и конференц-залов «Тихая зона / Идёт встреча / Wi-Fi» SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D15-06">
+      <model>Набор ПВХ табличек для банкетных залов, караоке и тойханы «Фотозона / Гардероб / Штраф» SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D15-07">
+      <model>Набор ПВХ табличек для ломбардов, обменных пунктов и ювелирных салонов SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D15-08">
+      <model>Набор ПВХ знаков для АЗС, котельных и газовых хозяйств «Огнеопасно / Газ / Не курить» SIGNIQ (20×20 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D15-09">
+      <model>Набор ПВХ табличек для фотостудий, подкастов и танцевальных студий «Идёт съёмка / Сменная обувь / Гримёрка» SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D15-10">
+      <model>Набор ПВХ табличек для фастфуда, донерных и столовых «Касса / Выдача заказов / Халяль / Уберите за собой» SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D16-01">
+      <model>Набор ПВХ табличек для нотариусов, адвокатов и юридических офисов «Нотариус / Адвокат / Приёмная / Архив» SIGNIQ (30×10 см, KZ+RU) — 5 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D16-02">
+      <model>Набор ПВХ табличек для сервисных центров по ремонту телефонов, ноутбуков и техники SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D16-04">
+      <model>Набор ПВХ табличек для мебельных салонов, шоурумов сантехники и строймаркетов SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D16-05">
+      <model>Набор ПВХ знаков для КПП, проходных и постов охраны «Пропуск / Досмотр / Въезд по списку» SIGNIQ (30×20 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D16-06">
+      <model>Набор ПВХ табличек навигации для БЦ, ТРЦ и жилых зданий «Лифт / Лестница / Выход / Паркинг» SIGNIQ (30×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D16-08">
+      <model>Набор ПВХ табличек для пунктов проката велосипедов, самокатов, лыж и спортинвентаря SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D16-10">
+      <model>Набор ПВХ табличек для ресепшена и зоны доставки офисов «Курьерам / Доставка / По пропускам» SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D17-02">
+      <model>Набор ПВХ табличек для агентств недвижимости и отделов продаж застройщиков SIGNIQ (30×10 см, KZ+RU) — 5 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D17-03">
+      <model>Набор ПВХ табличек для пищевых цехов, пекарен и кондитерских производств «Санитарная зона / Мойка рук» SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D17-04">
+      <model>Набор ПВХ табличек для спортивных площадок, футбольных полей и воркаут-зон SIGNIQ (30×20 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D17-05">
+      <model>Набор ПВХ табличек-инструкций для прачечных самообслуживания и химчисток ковров SIGNIQ (20×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D17-07">
+      <model>Набор ПВХ табличек для тиров, пейнтбола, страйкбола, лазертага и VR-арен SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D17-08">
+      <model>Набор ПВХ табличек для таксопарков, автопроката и транспортных компаний SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D17-09">
+      <model>Набор ПВХ знаков для пунктов приёма вторсырья, макулатуры и металлолома SIGNIQ (30×20 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D17-10">
+      <model>Набор ПВХ табличек для музыкальных школ, студий вокала и репетиционных баз SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
     </offer>
     <offer sku="SIGNIQ-P2-STK-CHEM">
       <model>Наклейки SIGNIQ для бытовой химии 63 шт (водостойкие)</model>
