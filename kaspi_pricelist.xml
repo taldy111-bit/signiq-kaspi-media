@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-28T14:57:11+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-28T15:01:11+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>SIGNIQ</company>
   <merchantid>30373699</merchantid>
   <offers>
@@ -32645,6 +32645,54 @@
     </offer>
     <offer sku="SIGNIQ-D17-10">
       <model>Набор ПВХ табличек для музыкальных школ, студий вокала и репетиционных баз SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D18-01">
+      <model>Набор ПВХ табличек для детейлинг-центров, полировки и оклейки авто SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D18-02">
+      <model>Набор ПВХ табличек для пунктов техосмотра и автострахования SIGNIQ (30×20 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D18-03">
+      <model>Набор ПВХ табличек для туристических агентств и визовых центров SIGNIQ (30×10 см, KZ+RU) — 5 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D18-04">
+      <model>Набор ПВХ табличек для магазинов косметики, парфюмерии и бьюти-бутиков SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D18-05">
+      <model>Набор ПВХ знаков для строительных площадок, объектов и прорабских SIGNIQ (30×20 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D18-06">
+      <model>Набор ПВХ табличек для веломастерских, ремонта электросамокатов и мопедов SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D18-07">
+      <model>Набор ПВХ табличек для автошкол, классов ПДД и автодромов SIGNIQ (30×10 см, KZ+RU) — 5 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D18-08">
+      <model>Набор ПВХ табличек для залов единоборств, бокса, борьбы и татами SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
       <brand>signiq</brand>
       <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
       <price>4990</price>
