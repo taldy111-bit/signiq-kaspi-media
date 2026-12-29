@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-29T10:23:36+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-29T10:24:57+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>SIGNIQ</company>
   <merchantid>30373699</merchantid>
   <offers>
@@ -32223,11 +32223,29 @@
       <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
       <price>21990</price>
     </offer>
+    <offer sku="SIGNIQ-D04-05">
+      <model>Комплект витринных наклеек SIGNIQ СКИДКИ ЖЕҢІЛДІКТЕР Oracal 60x40 см</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D04-06">
+      <model>Комплект витринных наклеек SIGNIQ МЫ ОТКРЫЛИСЬ БІЗ АШЫЛДЫҚ Oracal</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
     <offer sku="SIGNIQ-D04-07">
       <model>Набор тейбл-тентов SIGNIQ А4 на деревянной базе (дуб/сосна + акрил) — 3 шт</model>
       <brand>signiq</brand>
       <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
       <price>12990</price>
+    </offer>
+    <offer sku="SIGNIQ-D04-08">
+      <model>Настольный меловой мини-штендер SIGNIQ 20×30 см (дерево + грифель) — 2 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
     </offer>
     <offer sku="SIGNIQ-D04-09">
       <model>Уличный меловой А-штендер SIGNIQ 100×60 см (двусторонний, дерево + грифель)</model>
@@ -32339,6 +32357,12 @@
     </offer>
     <offer sku="SIGNIQ-D09-01">
       <model>Настенная полка-держатель для умной колонки (Алиса / Маруся) и камеры SIGNIQ (акрил 3 мм, 15×15 см)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D10-07">
+      <model>Набор разделителей размеров одежды на вешалки SIGNIQ XS-XXL Ромарк + акрил 12 шт</model>
       <brand>signiq</brand>
       <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
       <price>4990</price>
@@ -32723,6 +32747,12 @@
     </offer>
     <offer sku="SIGNIQ-D17-05">
       <model>Набор ПВХ табличек-инструкций для прачечных самообслуживания и химчисток ковров SIGNIQ (20×15 см, KZ+RU) — 4 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D17-06">
+      <model>Набор ПВХ табличек для магазинов смартфонов, электроники и мобильных аксессуаров SIGNIQ (25×15 см, KZ+RU) — 4 шт</model>
       <brand>signiq</brand>
       <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
       <price>4990</price>
