@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-29T10:24:57+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-29T16:08:12+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>SIGNIQ</company>
   <merchantid>30373699</merchantid>
   <offers>
@@ -32840,6 +32840,66 @@
       <brand>signiq</brand>
       <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
       <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-PT-68-20">
+      <model>Ценникодержатель Сигник 6x8 см L-образный акрил 1,8 мм — 20 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>8990</price>
+    </offer>
+    <offer sku="SIGNIQ-PT-68-50">
+      <model>Ценникодержатель Сигник 6x8 см L-образный акрил 1,8 мм — 50 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>19990</price>
+    </offer>
+    <offer sku="SIGNIQ-PT-68-100">
+      <model>Ценникодержатель Сигник 6x8 см L-образный акрил 1,8 мм — 100 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>36990</price>
+    </offer>
+    <offer sku="SIGNIQ-PT-57-20">
+      <model>Ценникодержатель Сигник 5x7 см L-образный акрил 1,8 мм — 20 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>8490</price>
+    </offer>
+    <offer sku="SIGNIQ-PT-57-50">
+      <model>Ценникодержатель Сигник 5x7 см L-образный акрил 1,8 мм — 50 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>18990</price>
+    </offer>
+    <offer sku="SIGNIQ-PT-BLK68-10">
+      <model>Ценники меловые чёрные Сигник 6x8 см L-образные — 10 шт + маркер</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-PT-BLK68-20">
+      <model>Ценники меловые чёрные Сигник 6x8 см L-образные — 20 шт + 2 маркера</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>9490</price>
+    </offer>
+    <offer sku="SIGNIQ-PT-PIK-15">
+      <model>Ценники на пике ножке меловые Сигник 8x6 см для мяса и выпечки — 15 шт + маркер</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-PT-DOM-10">
+      <model>Ценник двусторонний Домик А-образный Сигник 6x8 см — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-PT-MIX-22">
+      <model>Набор ценников Старт магазина Сигник 6x8 10шт + 5x7 10шт + A6 2шт — 22 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>9990</price>
     </offer>
     <offer sku="SIGNIQ-P2-STK-CHEM">
       <model>Наклейки SIGNIQ для бытовой химии 63 шт (водостойкие)</model>
