@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-30T13:35:20+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-31T10:17:02+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>SIGNIQ</company>
   <merchantid>30373699</merchantid>
   <offers>
@@ -32900,6 +32900,84 @@
       <brand>signiq</brand>
       <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
       <price>9990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-36">
+      <model>Ценникодержатель подвесной на кронштейн и вешалку для бутика Сигник (SIGNIQ) 7×10 см — 15 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-37">
+      <model>Ценник промо Сигник (SIGNIQ) «ЖЕҢІЛДІК / СПЕЦПРЕДЛОЖЕНИЕ» 6×8 см с яркой красной УФ-шапкой — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-38">
+      <model>Ценник промо Сигник (SIGNIQ) «ЖЕҢІЛДІК / СПЕЦПРЕДЛОЖЕНИЕ» 6×8 см с яркой красной УФ-шапкой — 50 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>21990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-39">
+      <model>Ценник Сигник (SIGNIQ) «ХАЛАЛ / HALAL» 7×10 см с зелёной УФ-шапкой и карманом — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-41">
+      <model>Ценник промо Сигник (SIGNIQ) «0% БӨЛІП ТӨЛЕУ» 6×8 см с карманом под вкладыш — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-42">
+      <model>Ценник премиум чёрный акрил с золотой рамкой Ромарк Сигник (SIGNIQ) 5×7 см — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-43">
+      <model>Ценник премиум чёрный акрил с золотой рамкой Ромарк Сигник (SIGNIQ) 6×8 см — 20 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>9990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-45">
+      <model>Стартовый оптовый набор ценников «Витрина PRO» Сигник (SIGNIQ) — 55 шт (20 шт 6×8 + 20 шт 5×7 + 10 шт Промо + 5 шт A6)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>22990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-46">
+      <model>Стартовый набор ценников «Бутик и Ювелирный» Сигник (SIGNIQ) — 40 шт (20 шт мини 4×6 + 10 шт 5×7 золото + 10 шт навесных)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>14990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-47">
+      <model>Тейбл-тент A6 (10,5×14,8 см) на деревянной базе (сосна/дуб + акрил 1,8 мм) Сигник (SIGNIQ) — 5 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-48">
+      <model>Менюхолдер L-образный A5 (14,8×21 см, акрил 1,8 мм) Сигник (SIGNIQ) — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>14990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-49">
+      <model>Буклетница настольная А5 (15×21 см, прозрачный акрил 2 мм) Сигник (SIGNIQ) — 2 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-50">
+      <model>Набор самоклеящихся акриловых карманов А5 (15×21 см + скотч 3М по 3 сторонам) Сигник (SIGNIQ) — 5 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>3990</price>
     </offer>
     <offer sku="SIGNIQ-P2-STK-CHEM">
       <model>Наклейки SIGNIQ для бытовой химии 63 шт (водостойкие)</model>
