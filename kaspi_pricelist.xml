@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-31T10:17:02+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-31T10:17:26+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>SIGNIQ</company>
   <merchantid>30373699</merchantid>
   <offers>
@@ -32900,6 +32900,210 @@
       <brand>signiq</brand>
       <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
       <price>9990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-01">
+      <model>Ценникодержатель Сигник (SIGNIQ) мини 4×6 см L-образный (акрил 1,8 мм) — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>3990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-02">
+      <model>Ценникодержатель Сигник (SIGNIQ) мини 4×6 см L-образный (акрил 1,8 мм) — 30 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-03">
+      <model>Ценникодержатель Сигник (SIGNIQ) мини 4×6 см L-образный (акрил 1,8 мм) — 100 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>21990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-04">
+      <model>Ценникодержатель Сигник (SIGNIQ) вертикальный 5×7 см (7×5 см) L-образный акрил 1,8 мм — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-05">
+      <model>Ценникодержатель Сигник (SIGNIQ) вертикальный 5×7 см (7×5 см) L-образный акрил 1,8 мм — 20 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>8490</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-06">
+      <model>Ценникодержатель Сигник (SIGNIQ) вертикальный 6×8 см (8×6 см) L-образный акрил 1,8 мм — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-08">
+      <model>Ценникодержатель Сигник (SIGNIQ) 9×6 см L-образный (акрил 1,8 мм) — 20 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>9490</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-09">
+      <model>Ценникодержатель Сигник (SIGNIQ) 9×6 см L-образный (акрил 1,8 мм) — 50 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>21990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-10">
+      <model>Ценникодержатель Сигник (SIGNIQ) A7 вертикальный (7,4×10,5 см) акрил 1,8 мм — 20 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>9990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-11">
+      <model>Ценникодержатель Сигник (SIGNIQ) 8×10 см L-образный (акрил 1,8 мм) — 20 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>9990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-12">
+      <model>Ценникодержатель Сигник (SIGNIQ) A6 (10,5×14,8 см) L-образный акрил 1,8 мм — 20 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>17990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-13">
+      <model>Ценники меловые чёрные Сигник (SIGNIQ) 5×7 см L-образные — 10 шт + белый маркер</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4490</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-14">
+      <model>Ценники меловые чёрные Сигник (SIGNIQ) 5×7 см L-образные — 20 шт + 2 маркера</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>8990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-15">
+      <model>Ценники меловые чёрные Сигник (SIGNIQ) 6×8 см L-образные — 50 шт + 3 маркера</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>21990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-16">
+      <model>Ценники меловые чёрные Сигник (SIGNIQ) 7×10 см L-образные — 10 шт + белый маркер</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-17">
+      <model>Ценники меловые чёрные Сигник (SIGNIQ) 7×10 см L-образные — 20 шт + 2 маркера</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>9490</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-18">
+      <model>Ценники меловые чёрные Сигник (SIGNIQ) A6 (10,5×14,8 см) L-образные — 5 шт + белый маркер</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-19">
+      <model>Ценники меловые чёрные двусторонние «Домик» Сигник (SIGNIQ) 6×8 см — 10 шт + маркер</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-20">
+      <model>Ценники меловые чёрные на пике (ножке) Сигник (SIGNIQ) 8×6 см — 30 шт + 2 маркера</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>9490</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-21">
+      <model>Ценники меловые фигурные «Облачко» на пике для выпечки и сыра Сигник (SIGNIQ) 7×7 см — 15 шт + маркер</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-22">
+      <model>Ценники меловые чёрные навесные на бутылку Сигник (SIGNIQ) — 50 шт + 2 маркера</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>11990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-23">
+      <model>Ценник двусторонний «Домик» А-образный Сигник (SIGNIQ) 5×7 см (акрил 1,8 мм) — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4490</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-24">
+      <model>Ценник двусторонний «Домик» А-образный Сигник (SIGNIQ) 5×7 см (акрил 1,8 мм) — 20 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>8490</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-25">
+      <model>Ценник двусторонний «Домик» А-образный Сигник (SIGNIQ) 6×8 см (акрил 1,8 мм) — 50 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>21990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-26">
+      <model>Ценник двусторонний «Домик» А-образный Сигник (SIGNIQ) 7×10 см (акрил 1,8 мм) — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-27">
+      <model>Ценник двусторонний «Домик» А-образный Сигник (SIGNIQ) A6 (10,5×14,8 см) — 5 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-28">
+      <model>Ценник двусторонний «Домик» А-образный Сигник (SIGNIQ) A6 (10,5×14,8 см) — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>9490</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-29">
+      <model>Ценникодержатель навесной на полку и стекло Сигник (SIGNIQ) 6×8 см (акрил 1,8 мм) — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4490</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-30">
+      <model>Ценникодержатель навесной на полку и стекло Сигник (SIGNIQ) 6×8 см (акрил 1,8 мм) — 50 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>19990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-31">
+      <model>Ценникодержатель навесной на полку и стекло Сигник (SIGNIQ) 5×7 см (акрил 1,8 мм) — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>3990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-32">
+      <model>Ценникодержатель навесной на полку и стекло Сигник (SIGNIQ) 5×7 см (акрил 1,8 мм) — 20 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-33">
+      <model>Ценникодержатель полочный самоклеящийся на торец полки Сигник (SIGNIQ) 8×4 см (акрил + скотч 3М) — 25 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-34">
+      <model>Ценникодержатель полочный самоклеящийся на торец полки Сигник (SIGNIQ) 8×4 см (акрил + скотч 3М) — 60 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>9990</price>
+    </offer>
+    <offer sku="SIGNIQ-D20-35">
+      <model>Ценникодержатель магнитный на металлическую витрину и холодильник Сигник (SIGNIQ) 6×8 см — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
     </offer>
     <offer sku="SIGNIQ-D20-36">
       <model>Ценникодержатель подвесной на кронштейн и вешалку для бутика Сигник (SIGNIQ) 7×10 см — 15 шт</model>
