@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-31T10:19:24+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2027-01-02T08:55:00+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>SIGNIQ</company>
   <merchantid>30373699</merchantid>
   <offers>
@@ -33200,6 +33200,42 @@
       <brand>signiq</brand>
       <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
       <price>3990</price>
+    </offer>
+    <offer sku="SIGNIQ-D21-05">
+      <model>Ценникодержатель магнитный на металлическую витрину и холодильник Сигник (SIGNIQ) 6×8 см — 20 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>9490</price>
+    </offer>
+    <offer sku="SIGNIQ-D21-06">
+      <model>Ценникодержатель полочный самоклеящийся на торец полки широкий Сигник (SIGNIQ) 10×4 см (скотч 3М) — 25 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D21-07">
+      <model>Ценники меловые чёрные на пике (ножке) Сигник (SIGNIQ) 8×6 см — 50 шт + 3 маркера</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>14990</price>
+    </offer>
+    <offer sku="SIGNIQ-D21-08">
+      <model>Ценники меловые чёрные широкие Сигник (SIGNIQ) 9×6 см L-образные — 10 шт + белый маркер</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D21-09">
+      <model>Ценник промо Сигник (SIGNIQ) «ХИТ / ЖАҢА» 6×8 см с оранжевой УФ-шапкой — 50 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>21990</price>
+    </offer>
+    <offer sku="SIGNIQ-D21-10">
+      <model>Стартовый набор ценников «Супермаркет и Гастроном» Сигник (SIGNIQ) — 60 шт (25 полочных 8×4 + 20 шт 9×6 + 15 промо)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>24990</price>
     </offer>
     <offer sku="SIGNIQ-P2-STK-CHEM">
       <model>Наклейки SIGNIQ для бытовой химии 63 шт (водостойкие)</model>
