@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2027-01-02T14:24:16+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2027-01-02T14:25:42+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>SIGNIQ</company>
   <merchantid>30373699</merchantid>
   <offers>
@@ -33410,6 +33410,12 @@
       <brand>signiq</brand>
       <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
       <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D24-06">
+      <model>Ценники меловые чёрные Т-образные двусторонние Сигник (SIGNIQ) 6×8 см — 10 шт + белый маркер</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
     </offer>
     <offer sku="SIGNIQ-D24-07">
       <model>Ценник промо Сигник (SIGNIQ) «ҮНЕМДІ / ВЫГОДНО» 6×8 см с зелёной УФ-шапкой — 10 шт</model>
