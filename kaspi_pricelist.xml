@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2027-01-02T09:05:02+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2027-01-02T09:13:29+05:00" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>SIGNIQ</company>
   <merchantid>30373699</merchantid>
   <offers>
@@ -33320,6 +33320,66 @@
       <brand>signiq</brand>
       <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
       <price>16990</price>
+    </offer>
+    <offer sku="SIGNIQ-D23-01">
+      <model>Ценникодержатель двусторонний А-образный «Домик» Сигник (SIGNIQ) 9×6 см (акрил 1,8 мм) — 30 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>13990</price>
+    </offer>
+    <offer sku="SIGNIQ-D23-02">
+      <model>Ценникодержатель полочный самоклеящийся на торец полки широкий Сигник (SIGNIQ) 10×4 см (скотч 3М) — 60 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>11490</price>
+    </offer>
+    <offer sku="SIGNIQ-D23-03">
+      <model>Ценникодержатель навесной на полку и стекло Сигник (SIGNIQ) 5×7 см (акрил 1,8 мм) — 50 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>17990</price>
+    </offer>
+    <offer sku="SIGNIQ-D23-04">
+      <model>Ценникодержатель на горлышко бутылки прозрачный Сигник (SIGNIQ) 5×9 см (акрил 1,8 мм) — 20 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D23-05">
+      <model>Ценники меловые чёрные мини L-образные Сигник (SIGNIQ) 4×6 см — 20 шт + белый маркер</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D23-06">
+      <model>Ценники меловые чёрные магнитные на холодильник и витрину Сигник (SIGNIQ) 6×8 см — 10 шт + маркер</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D23-07">
+      <model>Ценник промо Сигник (SIGNIQ) «ТИІМДІ БАҒА / ЛУЧШАЯ ЦЕНА» 6×8 см с жёлтой УФ-шапкой — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>4990</price>
+    </offer>
+    <offer sku="SIGNIQ-D23-08">
+      <model>Ценник премиум чёрный акрил с золотой рамкой Ромарк Сигник (SIGNIQ) 7×10 см — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D23-09">
+      <model>Ценникодержатель L-образный широкий Сигник (SIGNIQ) 12×8 см (акрил 1,8 мм) — 10 шт</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>7990</price>
+    </offer>
+    <offer sku="SIGNIQ-D23-10">
+      <model>Стартовый набор ценников «Электроника и Смартфоны» Сигник (SIGNIQ) — 35 шт (10 премиум серебро 6×8 + 15 шт 7×10 + 10 промо)</model>
+      <brand>signiq</brand>
+      <availabilities><availability available="yes" storeId="PP1" stockCount="100"/></availabilities>
+      <price>14990</price>
     </offer>
     <offer sku="SIGNIQ-P2-STK-CHEM">
       <model>Наклейки SIGNIQ для бытовой химии 63 шт (водостойкие)</model>
